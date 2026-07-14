@@ -27,7 +27,7 @@ export default function Navbar() {
 
   return (
     <div className="fixed top-0.5 left-0.5 right-0.5 w-full z-30">
-      <nav className="bg-white/70 dark:bg-black/70 backdrop-blur-md border border-white/20 dark:border-white/10 shadow-lg rounded-2xl px-6 py-3 transition-all duration-300">
+      <nav className="bg-slate-900 dark:bg-black/90 backdrop-blur-md border border-slate-900 dark:border-slate-900 shadow-lg  px-6 py-3 transition-all duration-300">
         <div className="flex items-center justify-between">
           {/* Logo */}
           <Logo />
@@ -38,19 +38,19 @@ export default function Navbar() {
               <Link
                 key={route.path}
                 href={route.path}
-                className="text-sm font-medium text-gray-700 dark:text-gray-200 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
+                className="text-lg font-medium text-white dark:text-gray-200 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
               >
                 {route.name}
               </Link>
             ))}
           </div>
 
-          {/* Desktop Auth Buttons */}
+          {/* Desktop */}
           <div className="hidden md:flex items-center gap-3">
             {isLoggedIn ? (
               <button
                 onClick={() => setIsLoggedIn(false)}
-                className="px-4 py-2 text-sm font-medium text-white bg-red-500 hover:bg-red-600 rounded-xl transition-all shadow-md shadow-red-500/20"
+                className="px-4 py-2 text-lg font-medium text-white bg-red-500 hover:bg-red-600 rounded-xl transition-all shadow-md shadow-red-500/20"
               >
                 Sign Out
               </button>
@@ -58,13 +58,13 @@ export default function Navbar() {
               <>
                 <button
                   onClick={() => setIsLoggedIn(true)}
-                  className="px-4 py-2 text-sm font-medium text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-800 rounded-xl transition-all"
+                  className="px-4 py-2 text-lg font-medium text-white dark:text-gray-800 hover:bg-gray-100 hover:text-gray-900 dark:hover:bg-gray-800 rounded-xl transition-all"
                 >
                   Sign In
                 </button>
                 <button
                   onClick={() => setIsLoggedIn(true)}
-                  className="px-4 py-2 text-sm md:text-base font-medium text-white bg-blue-600 hover:bg-blue-500 active:scale-95 rounded-xl transition-all shadow-lg shadow-blue-600/30 hover:shadow-blue-600/50"
+                  className="px-4 py-2 text-lg md:text-base font-medium text-white bg-blue-600 hover:bg-blue-500 active:scale-95 rounded-xl transition-all shadow-lg shadow-blue-600/30 hover:shadow-blue-600/50"
                 >
                   Sign Up
                 </button>
